@@ -1,0 +1,148 @@
+<mxfile host="Electron" agent="drawio">
+  <diagram name="校园网拓扑图" id="topology">
+    <mxGraphModel dx="1264" dy="931" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="550" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="pc0" parent="1" style="rect;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000;strokeWidth=1;fontFamily=Times New Roman;fontSize=8;rounded=0;" value="PC0&#xa;192.168.2.10" vertex="1">
+          <mxGeometry height="50" width="80" x="20" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="r-isp" parent="1" style="rect;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000;strokeWidth=1;fontFamily=Times New Roman;fontSize=8;rounded=0;" value="Router-ISP (2911)&#xa;Se0/0/0: 10.0.0.2&#xa;G0/0: 192.168.2.1" vertex="1">
+          <mxGeometry height="50" width="150" x="150" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="r-gw" parent="1" style="rect;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000;strokeWidth=1;fontFamily=Times New Roman;fontSize=8;rounded=0;" value="Router-GW (2911)&#xa;Se0/0/0: 10.0.0.1&#xa;G0/0.10: 192.168.10.1&#xa;G0/0.20: 192.168.20.1" vertex="1">
+          <mxGeometry height="50" width="150" x="380" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="core" parent="1" style="rect;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#000;strokeWidth=2;fontFamily=Times New Roman;fontSize=8;rounded=0;" value="Core-SW1 (2960-24TT)&#xa;核心层 | STP Root Bridge&#xa;priority 24576" vertex="1">
+          <mxGeometry height="50" width="160" x="280" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="dist1" parent="1" style="rect;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#000;strokeWidth=1;fontFamily=Times New Roman;fontSize=8;rounded=0;" value="Dist-SW1 (2960-24TT)&#xa;分布层 | Sec 28672&#xa;侧重 VLAN 10 教学区" vertex="1">
+          <mxGeometry height="50" width="150" x="140" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="dist2" parent="1" style="rect;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#000;strokeWidth=1;fontFamily=Times New Roman;fontSize=8;rounded=0;" value="Dist-SW2 (2960-24TT)&#xa;分布层 | Sec 28672&#xa;侧重 VLAN 20 办公区" vertex="1">
+          <mxGeometry height="50" width="150" x="430" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="acc1" parent="1" style="rect;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#000;strokeWidth=1;fontFamily=Times New Roman;fontSize=8;rounded=0;" value="Acc-JX1&#xa;接入层&#xa;VLAN 10" vertex="1">
+          <mxGeometry height="45" width="80" x="50" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="acc2" parent="1" style="rect;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#000;strokeWidth=1;fontFamily=Times New Roman;fontSize=8;rounded=0;" value="Acc-JX2&#xa;接入层&#xa;VLAN 10" vertex="1">
+          <mxGeometry height="45" width="80" x="210" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="acc3" parent="1" style="rect;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#000;strokeWidth=1;fontFamily=Times New Roman;fontSize=8;rounded=0;" value="Acc-BG1&#xa;接入层&#xa;VLAN 20" vertex="1">
+          <mxGeometry height="45" width="80" x="420" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="acc4" parent="1" style="rect;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#000;strokeWidth=1;fontFamily=Times New Roman;fontSize=8;rounded=0;" value="Acc-BG2&#xa;接入层&#xa;VLAN 20" vertex="1">
+          <mxGeometry height="45" width="80" x="580" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="pc1" parent="1" style="rect;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000;strokeWidth=1;fontFamily=Times New Roman;fontSize=8;rounded=0;" value="PC1&#xa;192.168.10.11&#xa;(DHCP)" vertex="1">
+          <mxGeometry height="45" width="80" x="26" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="pc2" parent="1" style="rect;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000;strokeWidth=1;fontFamily=Times New Roman;fontSize=8;rounded=0;" value="PC2&#xa;192.168.10.12&#xa;(DHCP)" vertex="1">
+          <mxGeometry height="45" width="80" x="120" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="dns" parent="1" style="rect;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000;strokeWidth=1;fontFamily=Times New Roman;fontSize=8;rounded=0;" value="DNS-Server&#xa;192.168.10.10&#xa;www.fitbase.com" vertex="1">
+          <mxGeometry height="45" width="90" x="205" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="pc3" parent="1" style="rect;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000;strokeWidth=1;fontFamily=Times New Roman;fontSize=8;rounded=0;" value="PC3&#xa;192.168.20.11&#xa;(DHCP)" vertex="1">
+          <mxGeometry height="45" width="80" x="380" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="pc4" parent="1" style="rect;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000;strokeWidth=1;fontFamily=Times New Roman;fontSize=8;rounded=0;" value="PC4&#xa;192.168.20.12&#xa;(DHCP)" vertex="1">
+          <mxGeometry height="45" width="80" x="470" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="http" parent="1" style="rect;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000;strokeWidth=1;fontFamily=Times New Roman;fontSize=8;rounded=0;" value="HTTP-Server&#xa;192.168.20.10" vertex="1">
+          <mxGeometry height="45" width="90" x="570" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="lay1" parent="1" style="text;html=1;fontSize=8;fontFamily=Times New Roman;fontStyle=1;fillColor=none;strokeColor=none;align=right;" value="外网" vertex="1">
+          <mxGeometry height="14" width="30" x="10" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="lay2" parent="1" style="text;html=1;fontSize=8;fontFamily=Times New Roman;fontStyle=1;fillColor=none;strokeColor=none;align=right;" value="WAN" vertex="1">
+          <mxGeometry height="14" width="30" x="310" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="lay3" parent="1" style="text;html=1;fontSize=8;fontFamily=Times New Roman;fontStyle=1;fillColor=none;strokeColor=none;align=right;" value="核心层" vertex="1">
+          <mxGeometry height="14" width="40" x="450" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="lay4" parent="1" style="text;html=1;fontSize=8;fontFamily=Times New Roman;fontStyle=1;fillColor=none;strokeColor=none;align=right;" value="分布层" vertex="1">
+          <mxGeometry height="14" width="40" x="590" y="268" as="geometry" />
+        </mxCell>
+        <mxCell id="lay5" parent="1" style="text;html=1;fontSize=8;fontFamily=Times New Roman;fontStyle=1;fillColor=none;strokeColor=none;align=right;" value="接入层" vertex="1">
+          <mxGeometry height="14" width="40" x="670" y="378" as="geometry" />
+        </mxCell>
+        <mxCell id="l1" edge="1" parent="1" source="pc0" style="endArrow=classic;html=1;strokeColor=#000;strokeWidth=1;fontFamily=Times New Roman;" target="r-isp">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l2" edge="1" parent="1" source="r-isp" style="endArrow=classic;html=1;strokeColor=#000;strokeWidth=1;fontFamily=Times New Roman;" target="r-gw" value="Serial 10.0.0.0/30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l3" edge="1" parent="1" source="r-gw" style="endArrow=classic;html=1;strokeColor=#000;strokeWidth=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;fontFamily=Times New Roman;" target="core" value="Trunk (802.1Q)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l4" edge="1" parent="1" source="core" style="endArrow=classic;html=1;strokeColor=#000;strokeWidth=1;exitX=0.25;exitY=1;entryX=0.5;entryY=0;fontFamily=Times New Roman;" target="dist1" value="Trunk">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l5" edge="1" parent="1" source="core" style="endArrow=classic;html=1;strokeColor=#000;strokeWidth=1;exitX=0.75;exitY=1;entryX=0.5;entryY=0;fontFamily=Times New Roman;" target="dist2" value="Trunk">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l6" edge="1" parent="1" source="dist1" style="endArrow=classic;html=1;strokeColor=#FF0000;strokeWidth=1;dashed=1;fontFamily=Times New Roman;" target="dist2" value="冗余 Trunk (STP Blocked)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l7" edge="1" parent="1" source="dist1" style="endArrow=classic;html=1;strokeColor=#000;strokeWidth=1;exitX=0.25;exitY=1;entryX=0.5;entryY=0;fontFamily=Times New Roman;" target="acc1" value="Trunk">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l8" edge="1" parent="1" source="dist1" style="endArrow=classic;html=1;strokeColor=#000;strokeWidth=1;exitX=0.75;exitY=1;entryX=0.5;entryY=0;fontFamily=Times New Roman;" target="acc2" value="Trunk">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l9" edge="1" parent="1" source="dist2" style="endArrow=classic;html=1;strokeColor=#000;strokeWidth=1;exitX=0.25;exitY=1;entryX=0.5;entryY=0;fontFamily=Times New Roman;" target="acc3" value="Trunk">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l10" edge="1" parent="1" source="dist2" style="endArrow=classic;html=1;strokeColor=#000;strokeWidth=1;exitX=0.75;exitY=1;entryX=0.5;entryY=0;fontFamily=Times New Roman;" target="acc4" value="Trunk">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l11" edge="1" parent="1" source="acc1" style="endArrow=classic;html=1;strokeColor=#000;strokeWidth=1;exitX=0.3;exitY=1;entryX=0.5;entryY=0;fontFamily=Times New Roman;" target="pc1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l12" edge="1" parent="1" source="acc1" style="endArrow=classic;html=1;strokeColor=#000;strokeWidth=1;exitX=0.7;exitY=1;entryX=0.5;entryY=0;fontFamily=Times New Roman;" target="pc2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l13" edge="1" parent="1" source="acc2" style="endArrow=classic;html=1;strokeColor=#000;strokeWidth=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;fontFamily=Times New Roman;" target="dns">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l14" edge="1" parent="1" source="acc3" style="endArrow=classic;html=1;strokeColor=#000;strokeWidth=1;exitX=0.3;exitY=1;entryX=0.5;entryY=0;fontFamily=Times New Roman;" target="pc3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l15" edge="1" parent="1" source="acc3" style="endArrow=classic;html=1;strokeColor=#000;strokeWidth=1;exitX=0.7;exitY=1;entryX=0.5;entryY=0;fontFamily=Times New Roman;" target="pc4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l16" edge="1" parent="1" source="acc4" style="endArrow=classic;html=1;strokeColor=#000;strokeWidth=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;fontFamily=Times New Roman;" target="http">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="net1" parent="1" style="text;html=1;fontSize=8;fontFamily=Times New Roman;fillColor=none;strokeColor=none;" value="192.168.2.0/24" vertex="1">
+          <mxGeometry height="14" width="70" x="50" y="88" as="geometry" />
+        </mxCell>
+        <mxCell id="net2" parent="1" style="text;html=1;fontSize=8;fontFamily=Times New Roman;fillColor=none;strokeColor=none;" value="192.168.10.0/24&#xa;(VLAN 10 JIAOXUE)" vertex="1">
+          <mxGeometry height="24" width="120" x="220" y="505" as="geometry" />
+        </mxCell>
+        <mxCell id="net3" parent="1" style="text;html=1;fontSize=8;fontFamily=Times New Roman;fillColor=none;strokeColor=none;" value="192.168.20.0/24&#xa;(VLAN 20 BANGONG)" vertex="1">
+          <mxGeometry height="24" width="120" x="475" y="505" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-title" parent="1" style="text;html=1;fontSize=9;fontStyle=1;fontFamily=Times New Roman;fillColor=none;strokeColor=none;" value="图例" vertex="1">
+          <mxGeometry height="14" width="40" x="700" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="leg1" parent="1" style="rect;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#000;strokeWidth=2;fontFamily=Times New Roman;fontSize=7;" value="核心层" vertex="1">
+          <mxGeometry height="18" width="55" x="700" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="leg2" parent="1" style="rect;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#000;strokeWidth=1;fontFamily=Times New Roman;fontSize=7;" value="分布层" vertex="1">
+          <mxGeometry height="18" width="55" x="700" y="184" as="geometry" />
+        </mxCell>
+        <mxCell id="leg3" parent="1" style="rect;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#000;strokeWidth=1;fontFamily=Times New Roman;fontSize=7;" value="接入层" vertex="1">
+          <mxGeometry height="18" width="55" x="700" y="208" as="geometry" />
+        </mxCell>
+        <mxCell id="leg4" parent="1" style="endArrow=classic;html=1;strokeColor=#FF0000;strokeWidth=1;dashed=1;fontFamily=Times New Roman;fontSize=7;" value="冗余链路" vertex="1">
+          <mxGeometry height="18" width="80" x="690" y="238" as="geometry" />
+        </mxCell>
+        <mxCell id="leg5" parent="1" style="endArrow=classic;html=1;strokeColor=#000;strokeWidth=1;fontFamily=Times New Roman;fontSize=7;" value="Trunk 链路" vertex="1">
+          <mxGeometry height="18" width="80" x="690" y="256" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

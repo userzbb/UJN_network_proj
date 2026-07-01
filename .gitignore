@@ -1,0 +1,28 @@
+# Packet Tracer backup files
+*.pka.bak
+*.pkt.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+
+# Temporary files
+*.tmp
+*.swp
+~*
+
+# Claude plans
+.claude/
+
+# Drawio temp
+.drawio-tmp/
+_converted/
+*.pptx
